@@ -1,0 +1,10 @@
+configuration,temperature,top_p,max_tokens,latency,output_tokens,quality_score
+Conservative,0.2,0.8,256,39.74,256,4
+Conservative,0.2,0.8,256,39.472,256,4
+Conservative,0.2,0.8,256,37.625,256,4
+Balanced,0.5,0.9,256,40.263,248,3
+Balanced,0.5,0.9,256,43.408,256,5
+Balanced,0.5,0.9,256,44.024,256,4
+Creative,0.8,0.95,256,45.027,256,5
+Creative,0.8,0.95,256,47.549,256,4
+Creative,0.8,0.95,256,42.817,256,4
